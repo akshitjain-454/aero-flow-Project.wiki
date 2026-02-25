@@ -260,4 +260,4 @@ Non-goals:
 
 2.Doesn’t want to learn complex airline rules or booking system logic.
 
-3.Doesn’t want to have long conversations with customer service or staff.****
+3.Doesn’t want to have long conversations with customer service or staff.
