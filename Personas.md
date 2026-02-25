@@ -1,6 +1,6 @@
 # Personas
 
-## Persona 1 – Journalist, red-green colourblind user
+## Persona 1 – Colourblind user
 
 <img width="1148" height="649" alt="Anne" src="https://github.com/user-attachments/assets/5ee6a9aa-e0f9-4723-be5a-d8a8987fe5e7" />
 
