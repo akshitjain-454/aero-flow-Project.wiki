@@ -1,1 +1,1 @@
-<img width="2068" height="1151" alt="image" src="https://github.com/user-attachments/assets/bc6021aa-1084-43c3-94f9-f9596225e711" />
+![db diagram](https://github.com/user-attachments/assets/f1ca7e01-5c20-4f28-9aa3-8ec0e29e6058)
