@@ -97,21 +97,21 @@ DDL:UI wireframes and db diagrams need to be done by the end of week2.
 ---
 
 
-# Weekly Team Meeting – Week 6
-# Date: (23/03/2026) & (25/03/2026)
-# Attendees: (All team members)
+## Weekly Team Meeting – Week 6
+**Date: (23/03/2026) & (25/03/2026)**
+**Attendees: (All team members)**
 
-## Purpose:
+Purpose:
 
 First meeting - To connect the current back-end to the working parts of the front-end.                           
 Second meeting - To discuss what needs to be done next and who will do what.
 
-## Discussion
-### First Meeting: 
+ Discussion
+**First Meeting:**
 Worked together to get the front-end working with the back-end. Small changes and improvements together helped to develop the project to a point where the current code was working together and we could see how our website was working with a conected front-end.
 We then spoke about some further improvements to the system and what could be done such as adding a way for the user to search and select airports based on their search as well as how this could be implemented in the front-end.                                                           
 
-### Second Meeting:
+**Second Meeting:**
 At this meeting, we decided what everyone was going to work on next. We decided that if each of us continued to focus on different areas of the project, this would be the most efficient way to get work done before combining our work together later on.
 
 Akshit - Continue working on front-end, especially for the booking system routes and other areas if possible.
