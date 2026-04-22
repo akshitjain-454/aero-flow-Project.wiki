@@ -87,6 +87,7 @@ Alex - Work on the booking repository and help with the front end if needed
  
 ### Next Steps
 Continue working over the next week, try get to a point where there is some working code for the backend and possibly a frontend. Start with the areas listed above then move onto what needs doing next. Communication will continue on Whatsapp and Teams so we will always keep each other updated with progress and what we will be doing next.
+
 ---
 
 ## Weekly Team Meeting – Week 4
