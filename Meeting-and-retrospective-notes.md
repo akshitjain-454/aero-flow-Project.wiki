@@ -131,7 +131,7 @@ The team agreed to continue using WhatsApp to communicate progress, raise issues
 | Work on the management backend | Jason and Alex | Next meeting | Initial management backend structure is started and ready for further development. |
 | Work on the booking frontend | Akshit and Shreya | Next meeting | Initial booking frontend structure is started and ready for further development. |
 | Support backend work and implementation where needed | Zihan | Next meeting | Backend tasks progress and team members receive support where needed. |
-| Continue communication through WhatsApp and Teams | All team members | Ongoing | Team members stay updated on progress, blockers, and changes. |
+| Continue communication through WhatsApp | All team members | Ongoing | Team members stay updated on progress, blockers, and changes. |
 | Review UI wireframes and database diagrams before coding continues | All team members | Next meeting | Designs are clearer and better aligned with the system requirements. |
 
 ## Outcome
@@ -257,4 +257,5 @@ Alex - Help Jason with the management system in the back-end, and also help othe
 Continue working over the holidays, try get to a point where we are happy with a final product by the end of the holidays. Start with the areas listed above then move onto what needs doing next. Communication will continue on Whatsapp and Teams so we will always keep each other updated with progress and what we will be doing next. 
 
 ---
+
 
