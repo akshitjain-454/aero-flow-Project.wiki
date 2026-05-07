@@ -62,6 +62,86 @@ DDL:UI wireframes and db diagrams need to be done by the end of week2.
 - Begin programming tasks in the following week based on the agreed designs.
 
 ---
+
+# Retrospective Meeting – Early Sprint
+
+**Date:** _(03/03/2026)_  
+**Attendees:** _(All team members)_  
+
+## Purpose
+
+To review the work completed during the first two weeks of the project, check the progress of personas, user stories, UI wireframes, and database diagrams, and agree on clearer task allocation before starting implementation.
+
+## Review Period
+
+This retrospective focused on the work completed during Week 1 and Week 2, including the creation of personas, user stories, initial UI wireframes, and database diagrams.
+
+## Discussion
+
+The team first reviewed the progress made during the first two weeks of the project. Personas and user stories had been completed to a reasonable standard, and the team had made progress on the UI wireframes and database diagrams.
+
+During the review, the team confirmed that the UI designs and database diagrams had been worked on and were ready to be checked before implementation. However, the team also discussed that the first version of the UI wireframes had become too messy because too many pages and ideas were being designed at once. As a result, the team decided to restart and improve the wireframes so that the design would be clearer and easier to follow.
+
+The team also discussed task allocation for the next stage of the project. It was agreed that each member should focus on a clearer module so that frontend and backend work could progress more efficiently. Akshit and Shreya would focus on frontend development, Daniel, Zihan, and Alex would focus on backend work, with Daniel and Alex working mainly on the booking backend, while Jason and Alex would work on the management backend.
+
+The team agreed to continue using WhatsApp to communicate progress, raise issues, and keep everyone updated between meetings.
+
+## What Went Well
+
+- Personas and user stories were completed during the early stage of the project.
+- The completion level of the user stories was reasonable and gave the team a useful starting point for implementation.
+- Initial UI wireframes and database diagrams had been produced and were ready for review.
+- The team began to form a clearer understanding of the system structure.
+- Initial task allocation became clearer, with Akshit and Shreya focusing on frontend work and Daniel, Zihan, Alex, and Jason focusing on backend work.
+- Each team member had a clearer idea of their responsibilities for the next stage.
+
+## What Did Not Go Well
+
+- The first version of the UI wireframes was too messy because too many pages and ideas were designed at the same time.
+- The team decided that the UI wireframes needed to be restarted and improved to make the design clearer.
+- Some design work still needed further checking before implementation could begin.
+- Frontend and backend responsibilities were not fully clear at the beginning, so the team needed to improve task allocation.
+- The team needed to make sure progress updates were communicated more regularly through WhatsApp.
+
+## Previous Action Outcomes
+
+| Previous Action | Owner | Outcome |
+|---|---|---|
+| Complete personas and user stories | All team members | Completed. The user stories were finished to a reasonable standard and could be used to support later implementation. |
+| Create initial UI wireframes | Frontend team / all team members | Partially completed. The first version was too messy, so the team decided to restart and improve the wireframes. |
+| Create database diagrams | Backend team / all team members | Completed enough for review, but still needed to be checked before coding began. |
+| Confirm task allocation for implementation | All team members | Improved during the retrospective. Each member was assigned to a clearer area of work. |
+
+## Decisions
+
+- Each team member will focus on a clearer module of the project.
+- Akshit and Shreya will focus on frontend development.
+- Daniel and Alex will focus mainly on the booking backend.
+- Jason and Alex will focus on the management backend.
+- The team will continue using WhatsApp to update each other on progress and problems.
+- The UI wireframes will be improved before the team fully moves into implementation.
+- The team will avoid starting too much coding before the designs and responsibilities are clear.
+
+## Actions
+
+| Action | Owner | Deadline | Expected Outcome |
+|---|---|---|---|
+| Continue improving the frontend wireframes and start frontend implementation | Zihan | Next meeting | Frontend design becomes clearer and ready to connect with backend work. |
+| Work on the booking backend | Daniel and Alex | Next meeting | Initial booking backend structure is started and ready for further development. |
+| Work on the management backend | Jason and Alex | Next meeting | Initial management backend structure is started and ready for further development. |
+| Work on the booking frontend | Akshit and Shreya | Next meeting | Initial booking frontend structure is started and ready for further development. |
+| Support backend work and implementation where needed | Zihan | Next meeting | Backend tasks progress and team members receive support where needed. |
+| Continue communication through WhatsApp and Teams | All team members | Ongoing | Team members stay updated on progress, blockers, and changes. |
+| Review UI wireframes and database diagrams before coding continues | All team members | Next meeting | Designs are clearer and better aligned with the system requirements. |
+
+## Outcome
+
+By the end of the retrospective, the team had reviewed the progress made during the first two weeks and identified both successful work and areas that needed improvement. Personas and user stories had been completed, but the UI wireframes needed to be improved because the first version was too messy. The team also agreed on clearer task allocation for the next stage, with frontend and backend responsibilities divided between team members.
+
+The retrospective helped the team move from early planning into implementation with clearer responsibilities, better communication plans, and a stronger focus on improving the design before continuing development.
+
+---
+
 ## Weekly Team Meeting – Week 3
 **Date:** _(4/03/2026)_  
 **Attendees:** _(Shreya, Alex, Jason & Daniel)_
