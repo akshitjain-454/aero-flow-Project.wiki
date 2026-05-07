@@ -58,9 +58,27 @@ so that I can guarantee we sit together before I pay for the ticket.
 
 ---
 
+### US-07 – Flight Cancellation
+**Persona:** First-time flyer (Jack)
+
+**User Story** As a booked passenger,  
+I want the ability to securely cancel my upcoming flight and clear it from my account overview,  
+so that I can independently manage my travel plans if my circumstances change.
+
+---
+
+### US-08 – Pay with Loyalty Points
+**Persona:** Frequent flyer (Sarah)
+
+**User Story** As a loyalty program member,  
+I want the option to toggle "Use Loyalty Points" during the checkout process,  
+so that I can instantly apply my accumulated Aetheria Miles to reduce the total cash cost of my booking.
+
+---
+
 ## Medium priority user stories
 
-### US-07 – Booking notifications
+### US-09 – Booking notifications
 **Persona:** First-time flyer (Jack)
 
 **User Story** As a first-time flyer,  
@@ -69,7 +87,7 @@ so that I feel comfortable and know exactly what to do next.
 
 ---
 
-### US-08 – Accessibility support
+### US-10 – Accessibility support
 **Persona:** Colourblind user (Anne)
 
 **User Story** As a colourblind user,  
@@ -78,7 +96,7 @@ so that I can understand what is being displayed instead of colour coding which 
 
 ---
 
-### US-09 – Group booking
+### US-11 – Group booking
 **Persona:** Family planner (Steve)
 
 **User Story** As a parent,  
@@ -87,7 +105,7 @@ so that I can avoid having to book individually for each of us.
 
 ---
 
-### US-10 – Reusable passenger information
+### US-12 – Reusable passenger information
 **Persona:** Family planner (Steve)
 
 **User Story** As a parent booking for my family,  
@@ -96,7 +114,7 @@ so that I can avoid having to waste time re-entering information for all my fami
 
 ---
 
-### US-11 – Loyalty Program Dashboard
+### US-13 – Loyalty Program Dashboard
 **Persona:** Frequent flyer (Sarah)
 
 **User Story** As a frequent flyer,  
@@ -105,7 +123,7 @@ so that I know exactly what perks I am entitled to on my next flight.
 
 ---
 
-### US-12 – Submit and Track Complaints
+### US-14 – Submit and Track Complaints
 **Persona:** Dissatisfied Customer (Emma)
 
 **User Story** As a passenger who experienced an issue,  
@@ -114,9 +132,27 @@ so that I know my feedback is being actively handled by the airline's administra
 
 ---
 
+### US-15 – Flight Modification Requests
+**Persona:** Business traveler (Marcus)
+
+**User Story** As a business traveler with changing schedules,  
+I want to submit a formal request from my dashboard to modify my flight details or update passenger passport information,  
+so that I can adapt my booking to my new requirements without calling customer service.
+
+---
+
+### US-16 – Interactive Flight Map
+**Persona:** Frequent flyer / Travel blogger (John)
+
+**User Story** As a traveler,  
+I want to view a visual map of my flight's route after booking,  
+so that I have a clear understanding of my journey's path and destinations.
+
+---
+
 ## Lower priority / Efficiency improvements
 
-### US-13 – Mobile Flight Comparison
+### US-17 – Mobile Flight Comparison
 **Persona:** Frequent flyer / Travel blogger (John)
 
 **User Story** As a travel blogger who books flights on the go,  
@@ -125,7 +161,7 @@ so that I can easily choose the best option from my mobile device.
 
 ---
 
-### US-14 – Fast booking for frequent flyers
+### US-18 – Fast booking for frequent flyers
 **Persona:** Frequent flyer / Travel blogger (John)
 
 **User Story** As a frequent travel blogger,  
@@ -136,9 +172,18 @@ so that I can confirm my travel plans within 30 minutes and focus on my blog.
 
 ## Staff features
 
-### US-15 – Customer Booking Search
+### US-19 – Customer Booking Search
 **Persona:** Customer service staff (Cam)
 
 **User Story** As a customer service employee,  
-I can search a database using a customer's name,  
-so that I can help them quickly find their bookings.
+I can search a database using a customer's name or booking reference,  
+so that I can help them quickly find their reservations and provide support.
+
+---
+
+### US-20 – Admin: Respond to Complaints
+**Persona:** Customer service staff (Cam)
+
+**User Story** As a customer service admin,  
+I want the ability to view, update the status of, and write a formal reply to user complaints directly from an admin panel,  
+so that passenger issues are resolved quickly and transparently.
