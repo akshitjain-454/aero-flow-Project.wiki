@@ -144,7 +144,7 @@ The retrospective helped the team move from early planning into implementation w
 
 ## Weekly Team Meeting – Week 3
 **Date:** _(4/03/2026)_  
-**Attendees:** _(Shreya, Alex, Jason & Daniel)_
+**Attendees:** _(Shreya, Alex, Zihan & Daniel)_
 
 ### Purpose
 To decide what part of the project different members of the team should work on.
@@ -155,15 +155,15 @@ To decide what part of the project different members of the team should work on.
 - During the discussion, we discovered Shreya had already started on a frontend and we decided to follow on and use the rest for the frontend with Akshit
 .  
 
-Akshit - Work on the frontend wiht Shreya by making the wireframes
+Akshit - Work on the booking frontend wiht Shreya
 
 Daniel - Work on the booking repository with Alex
 
-Shreya -  Work on the frontend wiht Shreya by making the wireframes
+Shreya -  Work on the booking frontend wiht Shreya
 
-Jason - Work on the management repo 
+Jason - Work on the management repository with Alex 
 
-Alex - Work on the booking repository and help with the front end if needed
+Alex - Work on the booking/management repository and help with the front end if needed
  
 ### Next Steps
 Continue working over the next week, try get to a point where there is some working code for the backend and possibly a frontend. Start with the areas listed above then move onto what needs doing next. Communication will continue on Whatsapp and Teams so we will always keep each other updated with progress and what we will be doing next.
@@ -172,7 +172,7 @@ Continue working over the next week, try get to a point where there is some work
 
 ## Weekly Team Meeting – Week 4
 **Date:** _(11/03/2026)_  
-**Attendees:** _(Shreya, Alex, Daniel, Jason)_
+**Attendees:** _(Shreya, Alex, Daniel, Zihan)_
 
 ### Purpose
 To review the changes made in the backend and to have frontend done.
@@ -200,7 +200,7 @@ Continue working over the next week, try get to a point where there is a working
 
 ## Weekly Team Meeting – Week 5
 **Date: 18/03/2026 **                                                                                        
-**Attendees: (Akshit, Alex, Daniel, Jason)**
+**Attendees: (Akshit, Alex, Daniel, Zihan)**
 
 ### Purpose:
 
