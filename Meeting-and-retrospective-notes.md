@@ -257,5 +257,54 @@ Alex - Help Jason with the management system in the back-end, and also help othe
 Continue working over the holidays, try get to a point where we are happy with a final product by the end of the holidays. Start with the areas listed above then move onto what needs doing next. Communication will continue on Whatsapp and Teams so we will always keep each other updated with progress and what we will be doing next. 
 
 ---
+# Retrospective Meeting – Final Sprint
+
+**Date:** _(5/5/2026)_  
+**Attendees:** _(All team members)_  
+
+## Purpose
+
+To review the progress made after the holiday period, check the outcome of previous actions, identify remaining frontend and backend integration issues, and agree on the final tasks needed before submission.
+
+## Discussion
+
+We first reviewed the work completed after returning from the holiday period. The booking and management backend work from the previous week had progressed smoothly overall. However, there were still some remaining frontend and backend integration tasks that needed to be checked before the final submission.
+
+Zihan and Alex discussed how users should receive notifications when their requests, such as complaint submissions and flight information change requests, are handled by administrators. This issue had mostly been fixed, with around 90% of the work completed, but the team agreed that it still needed final testing.
+
+Daniel and Shreya discussed the return flight functions, including return flight search, return seat assignment, and return ticket viewing. This involved frontend work and a quick backend fix to make the functionality work correctly.
+
+We also reviewed the issue with the broken nav.peb file on the user homepage. This had been fixed by Shreya before the meeting, which allowed us to move on to full system testing and final project clean-up.
+
+After discussing the technical work, the team confirmed the remaining non-code tasks, including completing the poster, improving the Wiki, and tidying the GitHub repository before Friday.
+
+## What Went Well
+
+- Booking and management backend work progressed smoothly during the previous week.
+- The broken nav.peb file on the user homepage was fixed before the meeting.
+- The notification issue for user requests was mostly resolved.
+- Team members communicated clearly about remaining technical tasks.
+- The team identified the final areas that needed testing and clean-up before submission.
+
+## What Did Not Go Well
+
+- Some frontend and backend integration issues still needed final testing.
+- The notification system for user requests was not fully confirmed as complete yet.
+- Return flight features still needed to be tested as part of the full booking journey.
+- Some documentation and repository clean-up tasks were still unfinished close to the deadline.
+
+## Decisions
+
+- Full system testing will begin now that the nav.peb issue has been fixed.
+- User request notifications will remain a priority until they have been fully tested.
+- Return flight functionality will be included in the final testing checklist.
+- The team will focus on bug fixing and integration rather than adding new major features.
+- The poster, Wiki, and GitHub repository must be finalised by Friday.
+
+## Outcome
+
+By the end of the retrospective, we had reviewed the work completed after the holiday and checked the outcome of important previous actions. The booking and management backend work had progressed smoothly, and the broken nav.peb issue had already been fixed before the meeting. This meant the team could focus on full system testing and final project clean-up.
+
+The team also identified the remaining areas that needed attention, including user request notifications, return flight functionality, frontend and backend integration, documentation, the poster, and the GitHub repository. Clear actions were agreed for the final stage so that the project could be completed before the Friday deadline.
 
 
