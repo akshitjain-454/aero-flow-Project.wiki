@@ -35,9 +35,18 @@ so that I can avoid errors that might affect my booking or boarding.
 
 ---
 
+### US-04 – Interactive Seat Selection
+
+**User Story**
+As a passenger traveling with family,
+I want to visually select specific seats for myself and my co-passengers during the booking flow,
+so that I can guarantee we sit together before I pay for the ticket.
+
+---
+
 ## Medium priority user stories
 
-### US-04 – Booking notifications
+### US-05 – Booking notifications
 **Persona:** First-time flyer (Jack)
 
 **User Story**  
@@ -47,7 +56,7 @@ so that I feel comfortable and know exactly what to do next.
 
 ---
 
-### US-05 – Accessibility support
+### US-06 – Accessibility support
 **Persona:** Colourblind user (Anne)
 
 **User Story**  
@@ -57,7 +66,7 @@ so that I can understand what is being displayed instead of colour coding which 
 
 ---
 
-### US-06 – Group booking
+### US-07 – Group booking
 **Persona:** Family planner (Steve)
 
 **User Story**  
@@ -67,7 +76,7 @@ so that I can avoid having to book individually for each of us.
 
 ---
 
-### US-07 – Reusable passenger information
+### US-08 – Reusable passenger information
 **Persona:** Family planner (Steve)
 
 **User Story**  
@@ -79,7 +88,7 @@ so that I can avoid having to waste time re-entering infomation for all family m
 
 ## Lower priority/Efficiency improvements
 
-### US-08 – Mobile Flight Comparison
+### US-09 – Mobile Flight Comparison
 **Persona:** Frequent flyer / Travel blogger (John)
 
 **User Story**  
@@ -89,7 +98,7 @@ so that I can easily choose the best option from my mobile device.
 
 ---
 
-### US-09 – Fast booking for frequent flyers
+### US-10 – Fast booking for frequent flyers
 **Persona:** Frequent flyer/Travel blogger (John)
 
 **User Story**  
@@ -101,10 +110,56 @@ so that I can confirm my travel plans within 30 minutes and focus on my blog.
 
 ## Staff features
 
-### US-10 – Customer Booking Search
+### US-11 – Customer Booking Search
 **Persona:** Customer service staff (Cam)
 
 **User Story**  
 As a customer service employee,  
 I can search a database using a customer's name,  
 so that I can help them quickly find their bookings.
+
+
+##Based on the exact features we’ve seen in your Kotlin/Ktor backend and Pebble frontend, here is a list of high-quality User Stories.
+
+These are tailored specifically to the functionality your team has actually built (Loyalty tiers, OTP registration, interactive seat selection, flexible date searching, flight modification requests, and the complaint system). You can copy and paste these directly into your GitHub Wiki.
+
+High priority user stories
+US-04 – Secure Account Registration
+Persona: Security-conscious user (Alex)
+
+User Story
+As a new user,
+I want my email address to be verified using a One-Time Password (OTP) during registration,
+so that I can be confident my account, loyalty points, and future flight tickets are secure.
+
+US-05 – Flexible Flight Search
+Persona: Budget-conscious traveler (Tom)
+
+User Story
+As a budget-conscious traveler,
+I want to search for flights with flexible dates (± 1 to 3 days),
+so that I can easily compare options and find the most convenient flight around my target travel time.
+
+US-06 – Interactive Seat Selection
+Persona: Comfort-conscious traveler (David)
+
+User Story
+As a passenger traveling with family,
+I want to visually select specific seats for myself and my co-passengers during the booking flow,
+so that I can guarantee we sit together before I pay for the ticket.
+
+## Other user stories
+
+### US-11 – Loyalty Program Dashboard
+**User Story**
+As a frequent flyer,
+I want to view a visual dashboard showing my available loyalty points, redeemed points, and progress toward my next tier (e.g., Gold to Platinum),
+so that I know exactly what perks I am entitled to on my next flight.
+
+###US-11 – Submit and Track Complaints
+
+**User Story**
+
+As a passenger who experienced an issue,
+I want to submit a formal complaint and track its status (Open, In Review, Resolved, Closed),
+so that I know my feedback is being actively handled by the airline's administration.
