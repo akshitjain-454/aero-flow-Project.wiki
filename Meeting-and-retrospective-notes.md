@@ -175,3 +175,6 @@ Alex - Help Jason with the management system in the back-end, and also help othe
 ### Next Step: 
 
 Continue working over the holidays, try get to a point where we are happy with a final product by the end of the holidays. Start with the areas listed above then move onto what needs doing next. Communication will continue on Whatsapp and Teams so we will always keep each other updated with progress and what we will be doing next. 
+
+---
+
