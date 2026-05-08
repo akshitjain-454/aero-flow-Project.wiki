@@ -9,7 +9,8 @@ This Home page provides a central index for all project documentation.
 Aero Flow is a flight booking web application designed to support users in searching for flights, making bookings, viewing tickets, submitting requests, and interacting with management features. The project includes both customer-facing booking functionality and management-side functionality.
 
 The system was developed as part of the COMP2850 Software Engineering group project. Our documentation records the development process, design decisions, user-centred planning, and project management work completed throughout the project.
-
+DISCLAIMER
+##All the images are AI generated (Gemini)
 ## Wiki Contents
 
 | Section | Description |
